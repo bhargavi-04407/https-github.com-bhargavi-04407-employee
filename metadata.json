@@ -1,0 +1,6 @@
+{
+  "name": "Employee Management System",
+  "description": "A comprehensive full-stack Employee Management System with secure role-based authentication, admin dashboard, interactive employee records list with advanced search/filtering, employee profile viewing, and CSV export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
